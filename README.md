@@ -67,6 +67,9 @@ class Eliezer {
   <a href="https://python.org">
     <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff" alt="Python"/>
   </a>
+  <a href="">
+    <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++"/>
+  </a>
 </div>
 
 <div align="center">
