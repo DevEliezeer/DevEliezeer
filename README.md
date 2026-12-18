@@ -33,7 +33,7 @@
 ```java
 class Eliezer {
   String pronouns = "he/him";
-  String location = "Arequipa, Perú";
+  String location = "República Independiente de Arequipa";
   String timezone = "UTC-05:00";
   String[] languages = {"Español", "English"};
   String[] interests = {"Technology", "Programming", "Design", "Chess"};
